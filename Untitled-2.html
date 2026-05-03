@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Display Flex</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    .demo-box {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.flex-demo {
+  display: flex;
+  background: #0a1f3d;
+  padding: 20px;
+  border-radius: 8px;
+  min-height: 120px;
+}
+
+.item {
+  background: #ffcc00;
+  color: black;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  border-radius: 8px;
+}
+
+    
+    .topbar {
+      display: flex;
+      align-items: center;
+      background: linear-gradient(135deg, #fa000096, #ff8c00);
+      color: rgba(119, 0, 109, 0.925);
+      padding: 10px 20px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: bold;
+      margin-right: auto;
+    }
+
+    .nav-menu {
+      display: flex;
+      gap: 30px;
+      list-style: none;
+    }
+
+    .nav-menu a {
+      color: rgb(255, 255, 255);
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s;
+    }
+
+    .nav-menu a:hover {
+      color: #ffff00;
+      transform: translateY(-3px);
+    }
+
+    .search {
+      padding: 8px 15px;
+      border: none;
+      border-radius: 25px;
+      margin: 0 15px;
+      width: 250px;
+    }
+
+    .login-btn {
+      background: #4CAF50;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 25px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+
+    .login-btn:hover {
+      background: #45a049;
+      transform: scale(1.05);
+    }
+
+    
+    .hero {
+      background: linear-gradient(135deg, #0a1f3d, #1e3a8a);
+      color: rgb(255, 255, 255);
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    .hero h1 {
+      font-size: 3.5rem;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1.3rem;
+      opacity: 0.9;
+    }
+  </style>
+</head>
+<body>
+
+  
+  <nav class="topbar">
+    <div class="logo">MI PAGINA</div>
+    
+    <ul class="nav-menu">
+      <li><a href="#">Inicio</a></li>
+      <li><a href="#">Proyectos</a></li>
+      <li><a href="#">Servicios</a></li>
+      <li><a href="#">Sobre mí</a></li>
+    </ul>
+
+    <input type="text" class="search" placeholder="🔎 Buscar...">
+
+    <button class="login-btn">Login</button>
+  </nav>
+
+  
+  <div class="hero">
+    <h1>Bienvenido a mi sitio</h1>
+    <p>Estoy aprendiendo Flexbox y creando mi  página web desde cero 🔥</p>
+  </div>
+
+  <div class="demo-box">
+      <h3>flex-direction</h3>
+      <div class="flex-demo row" style="flex-direction: row; gap: 10px;">
+        <div class="item">1</div>
+        <div class="item">2</div>
+        <div class="item">3</div>
+        <div class="item">4</div>
+      </div>
+    </div>
+
+    
+    <div class="demo-box">
+      <h3>justify-content</h3>
+      <div class="flex-demo" style="justify-content: space-between; gap: 10px;">
+        <div class="item">start</div>
+        <div class="item">center</div>
+        <div class="item">end</div>
+      </div>
+    </div>
+
+    
+    <div class="demo-box">
+      <h3>flex-wrap</h3>
+      <div class="flex-demo wrap" style="flex-wrap: wrap; gap: 10px;">
+        <div class="item">1</div>
+        <div class="item">2</div>
+        <div class="item">3</div>
+        <div class="item">4</div>
+        <div class="item">5</div>
+        <div class="item">6</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+</body>
+</html>
